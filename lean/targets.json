@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-062317-BEA9-WeissPrismSpanning",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88",
+      "source": {
+        "revision": "621e6309de5ed36f524d1970d470f9017f2cf5e7",
+        "path": "README.md",
+        "sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88",
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, last example in the first list, rectangular face of a triangular prism.",
+        "prior_credit": "Philip Weiss gave this graph and its counts. The numerical check in Open Math Agents by cenyejinxi records the same values."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nForm $G$ from two triangles $abc$ and $def$ with matching edges $ad,be,cf$. Add one vertex $g$ adjacent exactly to $a,b,d,e$. Then $c(G)=4096$ and $s(G)=8192$.",
+          "title": "Connected spanning subgraphs of a triangular prism with an extra vertex",
+          "value": "The rectangular face determines the four neighbors of the added vertex and gives a specific example at order seven."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限无向简单图。生成子图保留全部顶点，边集取原边集的任意子集。记所有选法数为 $s(G)$，其中得到连通图的选法数为 $c(G)$。不同边集分别计数。\n\n取三角形 $abc$ 和 $def$，加入匹配边 $ad,be,cf$。再添一个顶点 $g$，它恰与 $a,b,d,e$ 相邻，得到图 $G$。则 $c(G)=4096$，$s(G)=8192$。",
+          "title": "三棱柱添一个顶点后的连通生成子图数",
+          "value": "矩形面的四角确定新顶点的邻点，给出七阶的具体例子。"
+        }
+      }
+    }
+  }
 }
