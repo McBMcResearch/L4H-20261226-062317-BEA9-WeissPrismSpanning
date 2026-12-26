@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple graph",
+      "id": "simple",
+      "lean_fragment": "SimpleGraph (Fin n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "spanning subgraphs",
+      "id": "spanning",
+      "lean_fragment": "{H | H ≤ G}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "spanning subgraphs connected",
+      "id": "connected",
+      "lean_fragment": "{H | H ≤ G ∧ H.Connected}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n=7",
+      "id": "order",
+      "lean_fragment": "SimpleGraph (Fin 7)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "triangular prism",
+      "id": "initial",
+      "lean_fragment": "(0,1),(1,2),(2,0),(3,4),(4,5),(5,3),(0,3),(1,4),(2,5)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "join a new vertex to the four corners of one rectangular face",
+      "id": "added",
+      "lean_fragment": "(6,0),(6,1),(6,3),(6,4)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "4096",
+      "id": "count",
+      "lean_fragment": "(weissConnectedSpanning weissExample).ncard = 4096",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "8192",
+      "id": "total",
+      "lean_fragment": "(weissSpanning weissExample).ncard = 8192",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-621e6309de5ed36f524d1970d470f9017f2cf5e7",
+  "reading": {
+    "en": {
+      "contribution": "The rectangular face determines the four neighbors of the added vertex and gives a specific example at order seven.",
+      "credit": "Philip Weiss gave this graph and its counts. The numerical check in Open Math Agents by cenyejinxi records the same values.",
+      "motivation": "The total number of edge subsets follows from the edge list. Connectivity depends on how the edges meet.",
+      "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nForm $G$ from two triangles $abc$ and $def$ with matching edges $ad,be,cf$. Add one vertex $g$ adjacent exactly to $a,b,d,e$. Then $c(G)=4096$ and $s(G)=8192$.",
+      "title": "Connected spanning subgraphs of a triangular prism with an extra vertex"
+    },
+    "zh": {
+      "contribution": "矩形面的四角确定新顶点的邻点，给出七阶的具体例子。",
+      "credit": "Philip Weiss 给出例图和计数。贡献者 cenyejinxi 在 Open Math Agents 记录的数值核对与之相符。",
+      "motivation": "边数决定边子集总数，连通性还取决于边如何连接各顶点。",
+      "statement": "设 $G$ 为有限无向简单图。生成子图保留全部顶点，边集取原边集的任意子集。记所有选法数为 $s(G)$，其中得到连通图的选法数为 $c(G)$。不同边集分别计数。\n\n取三角形 $abc$ 和 $def$，加入匹配边 $ad,be,cf$。再添一个顶点 $g$，它恰与 $a,b,d,e$ 相邻，得到图 $G$。则 $c(G)=4096$，$s(G)=8192$。",
+      "title": "三棱柱添一个顶点后的连通生成子图数"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-062317-BEA9-WeissPrismSpanning",
+  "review_scope": {
+    "boundary_cases": "All subsets of the given edges are included, including the empty subset and the full graph. No vertices may be deleted.",
+    "correspondence": {
+      "conclusion": "$c(G)=4096$ and $s(G)=8192$.",
+      "correspondence": "In alphabetical order the first and second triples give the two triangles. The three matching edges give a prism. Vertex six is joined to the ends of the first two matching edges.",
+      "definitions": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+      "hypotheses": "The graph has exactly the listed vertices and edges. The two orientations specify the same undirected edge.",
+      "reviewer": "site-review-8KK8c8dl02GdbsB8MCyEE4x5zh4iFAY9NVlH17osiKA",
+      "scope": "All subsets of the given edges are included, including the empty subset and the full graph. No vertices may be deleted.",
+      "source_statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nForm $G$ from two triangles $abc$ and $def$ with matching edges $ad,be,cf$. Add one vertex $g$ adjacent exactly to $a,b,d,e$. Then $c(G)=4096$ and $s(G)=8192$."
+    },
+    "dependencies": "Finite set cardinality, the simple graph order, connectivity and adjacency under a bijection.",
+    "domains": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+    "nonvacuity": "The graph with two vertices and one edge has exactly one connected spanning subgraph out of two. Every explicit edge list defines an undirected graph by symmetrization.",
+    "preparer": "site-publication-621e6309de5ed36f524d1970d470f9017f2cf5e7",
+    "reviewer": "site-review-8KK8c8dl02GdbsB8MCyEE4x5zh4iFAY9NVlH17osiKA",
+    "source_sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88",
+    "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Philip Weiss"
+    ],
+    "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, last example in the first list, rectangular face of a triangular prism.",
+    "path": "README.md",
+    "prior_credit": "Philip Weiss gave this graph and its counts. The numerical check in Open Math Agents by cenyejinxi records the same values.",
+    "revision": "621e6309de5ed36f524d1970d470f9017f2cf5e7",
+    "sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88"
+  },
+  "source_digest": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88",
+  "sources": {
+    "README.md": {
+      "sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected\nimport Mathlib.Data.Set.Card\n\ndef weissSpanning {n : ℕ} (G : SimpleGraph (Fin n)) : Set (SimpleGraph (Fin n)) :=\n  {H | H ≤ G}\n\ndef weissConnectedSpanning {n : ℕ} (G : SimpleGraph (Fin n)) : Set (SimpleGraph (Fin n)) :=\n  {H | H ≤ G ∧ H.Connected}\n\ndef weissEdges : List (Fin 7 × Fin 7) :=\n  [(0,1),(1,2),(2,0),(3,4),(4,5),(5,3),(0,3),(1,4),(2,5),\n     (6,0),(6,1),(6,3),(6,4)]\n\ndef weissExample : SimpleGraph (Fin 7) :=\n  SimpleGraph.fromRel (fun x y => (x, y) ∈ weissEdges)\n\ndef wishpool_target_prop : Prop :=\n  (weissConnectedSpanning weissExample).ncard = 4096 ∧\n  (weissSpanning weissExample).ncard = 8192\n",
+    "state": "preparing",
+    "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88"
+  },
+  "target_id": "proposition"
+}
