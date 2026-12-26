@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88",
-      "source": {
-        "revision": "621e6309de5ed36f524d1970d470f9017f2cf5e7",
-        "path": "README.md",
-        "sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88",
-        "authors": [
-          "Philip Weiss"
-        ],
-        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, last example in the first list, rectangular face of a triangular prism.",
-        "prior_credit": "Philip Weiss gave this graph and its counts. The numerical check in Open Math Agents by cenyejinxi records the same values."
-      },
       "reading": {
         "en": {
           "statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nForm $G$ from two triangles $abc$ and $def$ with matching edges $ad,be,cf$. Add one vertex $g$ adjacent exactly to $a,b,d,e$. Then $c(G)=4096$ and $s(G)=8192$.",
@@ -35,7 +23,43 @@
           "title": "三棱柱添一个顶点后的连通生成子图数",
           "value": "矩形面的四角确定新顶点的邻点，给出七阶的具体例子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All subsets of the given edges are included, including the empty subset and the full graph. No vertices may be deleted.",
+        "correspondence": {
+          "conclusion": "$c(G)=4096$ and $s(G)=8192$.",
+          "correspondence": "In alphabetical order the first and second triples give the two triangles. The three matching edges give a prism. Vertex six is joined to the ends of the first two matching edges.",
+          "definitions": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+          "hypotheses": "The graph has exactly the listed vertices and edges. The two orientations specify the same undirected edge.",
+          "reviewer": "site-review-8KK8c8dl02GdbsB8MCyEE4x5zh4iFAY9NVlH17osiKA",
+          "scope": "All subsets of the given edges are included, including the empty subset and the full graph. No vertices may be deleted.",
+          "source_statement": "For a finite simple undirected graph $G$, a spanning subgraph keeps every vertex and chooses any subset of the edges. Let $s(G)$ count all such choices and $c(G)$ count those that give a connected graph. Distinct edge subsets count separately.\n\nForm $G$ from two triangles $abc$ and $def$ with matching edges $ad,be,cf$. Add one vertex $g$ adjacent exactly to $a,b,d,e$. Then $c(G)=4096$ and $s(G)=8192$."
+        },
+        "dependencies": "Finite set cardinality, the simple graph order, connectivity and adjacency under a bijection.",
+        "domains": "Finite simple undirected graphs on one fixed vertex type at a time. Subgraphs are ordered by edge inclusion on that type. The counts are finite set cardinalities.",
+        "evidence": {
+          "audit_sha256": "8f7776168d5f69caf3f7d3745b91a207b74b71a893451ec4ad36d81add94b913",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6cca5695476a0e39656582f40fece968a52d0ed90315a904a3a8c5d29270a6b2"
+        },
+        "nonvacuity": "The graph with two vertices and one edge has exactly one connected spanning subgraph out of two. Every explicit edge list defines an undirected graph by symmetrization.",
+        "preparer": "site-publication-621e6309de5ed36f524d1970d470f9017f2cf5e7",
+        "reviewer": "site-review-8KK8c8dl02GdbsB8MCyEE4x5zh4iFAY9NVlH17osiKA",
+        "source_sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88",
+        "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88"
+      },
+      "source": {
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 516850, first revision, November 12, 2026, last example in the first list, rectangular face of a triangular prism.",
+        "path": "README.md",
+        "prior_credit": "Philip Weiss gave this graph and its counts. The numerical check in Open Math Agents by cenyejinxi records the same values.",
+        "revision": "621e6309de5ed36f524d1970d470f9017f2cf5e7",
+        "sha256": "b5d6e2f3373ab95feeb3e792e243534ac8f00d551719486815ea7e3ef00cbc88"
+      },
+      "state": "ready",
+      "target_digest": "25165dfd5403b30201adb6330eddefec40dea4444903916f8ab0329f3ba6bc88"
     }
   }
 }
